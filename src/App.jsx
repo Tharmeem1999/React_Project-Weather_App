@@ -27,6 +27,18 @@ const App = () => {
     setSelectedCity(city);
   };
 
+  // select a default city when the component first mounts
+  useEffect(() => {
+    const defaultCity = {
+      name: "London",
+      country: "United Kingdom",
+      latitude: 51.5074,
+      longitude: -0.1278,
+    };
+
+    setSelectedCity(defaultCity);
+  }, [])
+
   // Fetch weather data when a city is selected
   useEffect(() => {
     if (!selectedCity) return;
@@ -101,7 +113,7 @@ const App = () => {
 
     // transform and set 6-day forecast data (exclusive today)
     const forecast = daily.time.slice(1, 7).map((date, index) => ({
-      day: new Date(date).toLocalDateString(undefined, { weekday: "long" }),
+      day: new Date(date).toLocaleDateString(undefined, { weekday: "long" }),
       minTemp: daily.temperature_2m_min[index + 1],
       maxTemp: daily.temperature_2m_max[index + 1],
       weatherCode: daily.weather_code[index + 1],
