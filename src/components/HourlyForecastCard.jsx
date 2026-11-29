@@ -1,7 +1,7 @@
 const HourlyForecastCard = ({ hour, icon }) => {
     return (
         // Container for the card with styles for layout, background, and hover effect
-        <div className="flex-shrink-0 bg-white/10 rounded-xl p-4 min-w-[120px] text-center hover:bg-white/20 transition-colors duration-200">
+        <div className="shrink-0 bg-white/10 rounded-xl p-4 min-w-30 text-center hover:bg-white/20 transition-colors duration-200">
             {/* Display the hour's time */}
             <div className="text-blue-100 text-sm mb-2">{hour.time}</div>
 
