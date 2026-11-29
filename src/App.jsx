@@ -27,18 +27,6 @@ const App = () => {
     setSelectedCity(city);
   };
 
-  // select a default city when the component first mounts
-  useEffect(() => {
-    const defaultCity = {
-      name: "London",
-      country: "United Kingdom",
-      latitude: 51.5074,
-      longitude: -0.1278,
-    };
-
-    setSelectedCity(defaultCity);
-  }, [])
-
   // Fetch weather data when a city is selected
   useEffect(() => {
     if (!selectedCity) return;
@@ -137,7 +125,7 @@ const App = () => {
 
   return (
     // Page container with gradient bckground
-    <div className="min-h-screen bg-linear-to-br from-blue-400 via-blue-500" >
+    <div className="min-h-screen bg-linear-to-br from-blue-700 via-blue-800" >
       {/* Inner coontainer for spacing */}
       <div className="container mx-auto px-4 py-8">
         {/* App header section */}
