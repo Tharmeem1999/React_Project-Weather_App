@@ -2,6 +2,8 @@
 
 A responsive weather dashboard built with React and Vite. Search for a city, view its current conditions, browse a 24-hour forecast, and check a six-day outlook powered by Open-Meteo.
 
+**Live Demo:** [View Live App](react-project-weather-app-livid.vercel.app)
+
 ## Features
 
 - City autocomplete with up to five suggestions
